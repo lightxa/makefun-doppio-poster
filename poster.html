@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Doppio poster</title>
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;700;800&display=swap" rel="stylesheet">
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body { width: 1200px; height: 675px; overflow: hidden; }
+  .poster {
+    position: relative; width: 1200px; height: 675px; overflow: hidden;
+    background: radial-gradient(900px 520px at 88% -10%, #5a2a3d 0%, rgba(90,42,61,0) 60%),
+                linear-gradient(135deg, #2a1740 0%, #1b0f2e 62%, #160a26 100%);
+    font-family: 'Outfit', 'Segoe UI', system-ui, sans-serif;
+    color: #F3EEE9;
+  }
+  .logo { position: absolute; left: 64px; top: 52px; width: 330px; height: 100px; }
+  .site { position: absolute; right: 64px; top: 84px; font-size: 26px; font-weight: 700; color: #F3EEE9; opacity: 0.85; letter-spacing: 0.2px; }
+  .headline { position: absolute; left: 64px; top: 188px; width: 660px; font-size: 74px; line-height: 1.04; font-weight: 800; letter-spacing: -1px; }
+  .headline .coral { color: #F0664A; }
+  .sub { position: absolute; left: 64px; top: 436px; width: 600px; font-size: 29px; line-height: 1.35; font-weight: 400; color: #E9E2F2; }
+  .sub b { color: #F4A47E; font-weight: 700; }
+  .card {
+    position: absolute; right: 64px; top: 200px; width: 380px;
+    background: rgba(255,255,255,0.07); border: 1px solid rgba(243,238,233,0.28);
+    border-radius: 20px; padding: 22px 26px 18px;
+  }
+  .card .live { font-size: 18px; font-weight: 700; letter-spacing: 2.5px; color: #F3EEE9; margin-bottom: 14px; }
+  .card .live .dot { color: #58D68D; }
+  .card .who { display: flex; justify-content: space-between; font-size: 22px; font-weight: 700; margin-top: 10px; }
+  .card .who span:last-child { font-weight: 400; color: #C9BFD9; font-size: 19px; }
+  .card .line { font-size: 21px; line-height: 1.35; color: #E9E2F2; margin-top: 2px; }
+  .card .foot { border-top: 1px solid rgba(243,238,233,0.25); margin-top: 14px; padding-top: 12px; font-size: 20px; line-height: 1.4; color: #B9F5CF; font-weight: 700; }
+  .card .foot small { display: block; color: #C9BFD9; font-weight: 400; font-size: 18px; margin-top: 2px; }
+  .chips { position: absolute; left: 64px; bottom: 54px; display: flex; gap: 16px; }
+  .chip {
+    border: 1.5px solid #F4A47E; border-radius: 999px; padding: 13px 24px;
+    font-size: 22px; font-weight: 700; color: #F3EEE9; white-space: nowrap;
+  }
+  .ring { position: absolute; right: -140px; bottom: -190px; width: 420px; height: 420px; border: 26px solid rgba(240,102,74,0.14); border-radius: 50%; }
+</style>
+</head>
+<body>
+<div class="poster">
+  <div class="ring"></div>
+
+  <!-- Official Doppio logo, unaltered geometry; on this dark background every #3B2C56 becomes #F3EEE9, as the brief instructs. -->
+  <svg class="logo" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 330 100"><defs><clipPath id="y"><circle cx="42" cy="46" r="26"/></clipPath></defs><circle cx="42" cy="46" r="26" fill="#F3EEE9"/><circle cx="62" cy="58" r="22" fill="#F0664A"/><circle cx="62" cy="58" r="22" fill="#F4A47E" clip-path="url(#y)"/><text x="100" y="68" font-family="Outfit" font-weight="700" font-size="50" fill="#F3EEE9">Dop<tspan fill="#F0664A">p</tspan>io</text></svg>
+
+  <div class="site">heydoppio.com</div>
+
+  <div class="headline">Your meeting had<br>a bot in it?<br><span class="coral">Mine didn&rsquo;t.</span></div>
+
+  <div class="sub">Doppio takes the notes.<br>No bot ever joins your call &mdash; in <b>60+ languages</b>, even mid-sentence.</div>
+
+  <div class="card">
+    <div class="live"><span class="dot">&#9679;</span> LIVE TRANSCRIPT</div>
+    <div class="who"><span>Maya</span><span>00:04</span></div>
+    <div class="line">Cholo, let&rsquo;s switch to Bangla for this part?</div>
+    <div class="who"><span>Rafi</span><span>00:07</span></div>
+    <div class="line">Sure &mdash; budget approved, let&rsquo;s move on.</div>
+    <div class="foot">&#10003; Summary + action items<small>right after the meeting &middot; Ask Doppio</small></div>
+  </div>
+
+  <div class="chips">
+    <div class="chip">60+ languages</div>
+    <div class="chip">Audio never kept</div>
+    <div class="chip">Free 2 hrs/month, no card</div>
+  </div>
+</div>
+</body>
+</html>
